@@ -1,0 +1,5 @@
+# dsh-interrupt-send bundle patch: mount the package under its name so its
+# client bundle loads and its host stub keeps the composition row valid.
+- insert:
+    - id: dsh-interrupt-send
+      name: dsh-interrupt-send

@@ -1,0 +1,12 @@
+{
+  "name": "dsh-interrupt-send",
+  "description": "Composer tool-row button: abort the running turn and send the current draft immediately",
+  "version": "1.0.0",
+  "entry": {
+    "name": "dsh-interrupt-send",
+    "inject": []
+  },
+  "client": {
+    "platform": "web"
+  }
+}
